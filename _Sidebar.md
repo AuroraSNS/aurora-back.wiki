@@ -9,6 +9,6 @@ Project Strategies
 
 Project Design
 + [DB schema](https://github.com/AuroraSNS/aurora-back/wiki/DB-schema)
-+ [API Docs](https://github.com/AuroraSNS/aurora-back/wikiAPI-Document)
++ [API Docs](https://github.com/AuroraSNS/aurora-back/wiki/API-Document)
 + [Prototype](https://github.com/AuroraSNS/aurora-back/wiki/Prototype)
 + [Work Flow](https://github.com/AuroraSNS/aurora-back/wiki/Work-Flow)
