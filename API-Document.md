@@ -1,5 +1,5 @@
 # Aurora API Document 
-### written in Gitbook
+### written in Swagger
 
 #### [API Document 보러가기](https://api.aurora.center/swagger-ui/index.html#/)
 
