@@ -5,7 +5,6 @@ Team
 
 Project Strategies
 + [Tech Stack](https://github.com/AuroraSNS/aurora-back/wiki/Tech-Stack)
-+ [Management](https://github.com/AuroraSNS/aurora-back/wiki/Management)
 
 Project Design
 + [DB schema](https://github.com/AuroraSNS/aurora-back/wiki/DB-schema)
